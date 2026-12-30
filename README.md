@@ -24,7 +24,7 @@ Everything the scripts install or check is listed in [`setup.mjs`](setup.mjs):
 | MCP `chrome-devtools` | `npx -y chrome-devtools-mcp@latest` | all (`*`) |
 | MCP `playwright` | `npx -y @playwright/mcp@latest` | all (`*`) |
 | MCP `codegraph` | `npx -y @colbymchenry/codegraph@1.6.7 serve --mcp --no-telemetry` | all (`*`) |
-| Global instructions | [`copilot-instructions.md`](copilot-instructions.md), pointing at an engineering standards checkout | — |
+| Global instructions | [`copilot-instructions.md`](copilot-instructions.md), pointing at an engineering standards checkout and the home media server notes | — |
 
 Copilot installs the current marketplace release of each plugin; an existing
 direct install is kept. The user `github` server is separate from Copilot's
@@ -51,7 +51,9 @@ Fork the repository, then edit `setup.mjs`. Both scripts read it:
 - **`servers`**: MCP servers with a `url` (HTTP) or `command` (stdio), and
   `tools`: `'*'` or a list of tool names.
 - **`copilot-instructions.md`**: the global instructions template.
-  `{{STANDARDS_README}}` is replaced with the standards README path.
+  `{{STANDARDS_README}}` is replaced with the standards README path. The
+  `Home media server` section points agents at `~/repos/media-server/README.md`;
+  edit or remove it in your fork.
 
 For a one-off choice without editing, both scripts accept the same options:
 
